@@ -24,25 +24,25 @@
 </g>
 <text x="104" y="67" class="t">Lenguajes más usados</text>
 
-<defs><clipPath id="cb"><rect x="40" y="108" width="520" height="14" rx="7"/></clipPath></defs><rect x="40" y="108" width="520" height="14" rx="7" fill="#1a0714" fill-opacity=".6"/><g clip-path="url(#cb)"><g class="grow"><rect x="40.0" y="108" width="107.8" height="14" fill="#ff8cc6"/><rect x="150.8" y="108" width="106.7" height="14" fill="#f472b6"/><rect x="260.6" y="108" width="95.3" height="14" fill="#db2777"/><rect x="358.9" y="108" width="87.7" height="14" fill="#c084fc"/><rect x="449.6" y="108" width="72.4" height="14" fill="#a855f7"/><rect x="524.9" y="108" width="32.1" height="14" fill="#f9a8d4"/></g></g><g class="up" style="animation-delay:0.30s">
+<defs><clipPath id="cb"><rect x="40" y="108" width="520" height="14" rx="7"/></clipPath></defs><rect x="40" y="108" width="520" height="14" rx="7" fill="#1a0714" fill-opacity=".6"/><g clip-path="url(#cb)"><g class="grow"><rect x="40.0" y="108" width="110.3" height="14" fill="#ff8cc6"/><rect x="153.3" y="108" width="105.4" height="14" fill="#f472b6"/><rect x="261.7" y="108" width="96.0" height="14" fill="#db2777"/><rect x="360.7" y="108" width="86.6" height="14" fill="#c084fc"/><rect x="450.3" y="108" width="72.0" height="14" fill="#a855f7"/><rect x="525.3" y="108" width="31.7" height="14" fill="#f9a8d4"/></g></g><g class="up" style="animation-delay:0.30s">
  <circle cx="47" cy="157" r="7" fill="#ff8cc6"/>
  <text x="64" y="162" class="l" style="fill:#ffe4f1">JavaScript</text>
- <text x="300" y="162" text-anchor="end" class="l">21.2%</text>
+ <text x="300" y="162" text-anchor="end" class="l">21.7%</text>
 </g>
 <g class="up" style="animation-delay:0.38s">
  <circle cx="327" cy="157" r="7" fill="#f472b6"/>
  <text x="344" y="162" class="l" style="fill:#ffe4f1">Java</text>
- <text x="580" y="162" text-anchor="end" class="l">21.0%</text>
+ <text x="580" y="162" text-anchor="end" class="l">20.8%</text>
 </g>
 <g class="up" style="animation-delay:0.46s">
  <circle cx="47" cy="203" r="7" fill="#db2777"/>
  <text x="64" y="208" class="l" style="fill:#ffe4f1">CSS</text>
- <text x="300" y="208" text-anchor="end" class="l">18.8%</text>
+ <text x="300" y="208" text-anchor="end" class="l">19.0%</text>
 </g>
 <g class="up" style="animation-delay:0.54s">
  <circle cx="327" cy="203" r="7" fill="#c084fc"/>
  <text x="344" y="208" class="l" style="fill:#ffe4f1">TypeScript</text>
- <text x="580" y="208" text-anchor="end" class="l">17.4%</text>
+ <text x="580" y="208" text-anchor="end" class="l">17.2%</text>
 </g>
 <g class="up" style="animation-delay:0.62s">
  <circle cx="47" cy="249" r="7" fill="#a855f7"/>
@@ -52,6 +52,6 @@
 <g class="up" style="animation-delay:0.70s">
  <circle cx="327" cy="249" r="7" fill="#f9a8d4"/>
  <text x="344" y="254" class="l" style="fill:#ffe4f1">Python</text>
- <text x="580" y="254" text-anchor="end" class="l">6.7%</text>
+ <text x="580" y="254" text-anchor="end" class="l">6.6%</text>
 </g>
 </svg>
