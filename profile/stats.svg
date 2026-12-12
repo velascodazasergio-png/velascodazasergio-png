@@ -58,6 +58,6 @@
  <rect x="320" y="224" width="260" height="46" rx="14" fill="#1a0714" fill-opacity=".45" stroke="#f472b6" stroke-opacity=".25"/>
  <g transform="translate(344,247) scale(.8)" fill="none" stroke="#ff8cc6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cy="-4" r="4.5"/><path d="M-9 10a9 7 0 0 1 18 0"/></g>
  <text x="366" y="252" class="l">Seguidores</text>
- <text x="564" y="254" text-anchor="end" class="v">5</text>
+ <text x="564" y="254" text-anchor="end" class="v">6</text>
 </g>
 </svg>
